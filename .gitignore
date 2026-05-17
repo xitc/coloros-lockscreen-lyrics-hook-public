@@ -1,0 +1,6 @@
+lrc-hook.apk
+*.class
+*.dex
+*.apk
+.DS_Store
+
